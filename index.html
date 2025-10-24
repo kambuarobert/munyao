@@ -1,0 +1,56 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chuka Hospital Booking System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Chuka Hospital Booking System</h1>
+
+    <div class="login-box" id="login-box">
+        <h2>Login</h2>
+        <input type="text" id="username" placeholder="Enter Username">
+        <input type="password" id="password" placeholder="Enter Password">
+        <button onclick="login()">Login</button>
+        <p id="login-error"></p>
+    </div>
+
+    <div class="booking-box" id="booking-box">
+        <h2>Book Appointment</h2>
+        <input type="text" id="patient-name" placeholder="Full Name">
+        <input type="number" id="patient-age" placeholder="Age">
+        <select id="doctor">
+            <option>Select Doctor</option>
+            <option>Dr. John Mwangi - Cardiologist</option>
+            <option>Dr. Mary Wanjiru - Pediatrician</option>
+            <option>Dr. James Otieno - Surgeon</option>
+        </select>
+        <input type="date" id="date">
+        <button onclick="bookAppointment()">Book Now</button>
+        <p id="booking-message"></p>
+    </div>
+
+    <div class="gallery">
+        <h2>Our Doctors</h2>
+        <div class="images">
+            <img src="https://cdn.pixabay.com/photo/2016/03/27/21/16/doctor-1285710_1280.jpg" alt="Doctor 1">
+            <img src="https://cdn.pixabay.com/photo/2017/08/06/08/09/doctor-2591373_1280.jpg" alt="Doctor 2">
+            <img src="https://cdn.pixabay.com/photo/2017/07/10/07/04/doctor-2489290_1280.jpg" alt="Doctor 3">
+        </div>
+
+        <h2>Our Patients</h2>
+        <div class="images">
+            <img src="https://cdn.pixabay.com/photo/2018/02/06/13/38/child-3137007_1280.jpg" alt="Patient 1">
+            <img src="https://cdn.pixabay.com/photo/2017/06/21/07/17/people-2425121_1280.jpg" alt="Patient 2">
+            <img src="https://cdn.pixabay.com/photo/2018/02/16/21/12/patient-3154932_1280.jpg" alt="Patient 3">
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

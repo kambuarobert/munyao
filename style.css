@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f7fa;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px #aaa;
+    border-radius: 10px;
+}
+h1, h2 {
+    text-align: center;
+    color: #2c3e50;
+}
+input, select {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 10px auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button {
+    display: block;
+    width: 94%;
+    padding: 10px;
+    margin: 10px auto;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: #2980b9;
+}
+.login-box, .booking-box {
+    display: none;
+}
+.gallery {
+    text-align: center;
+}
+.images {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.images img {
+    width: 180px;
+    height: 150px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+#login-box {
+    display: block;
+}
+#booking-message, #login-error {
+    text-align: center;
+    color: red;
+}
